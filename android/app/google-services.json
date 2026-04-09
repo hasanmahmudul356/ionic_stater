@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "1059957346598",
+    "firebase_url": "https://hisabpos-31f14-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "hisabpos-31f14",
+    "storage_bucket": "hisabpos-31f14.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1059957346598:android:e512520012c3c0184571e7",
+        "android_client_info": {
+          "package_name": "com.jcfhr.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC6RZwQs0Fx4J5Jiw0o-h-pnHCY3LjBMe8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">JCF HR</string>
+    <string name="title_activity_main">JCF HR</string>
+    <string name="package_name">com.jcfhr.app</string>
+    <string name="custom_url_scheme">com.jcfhr.app</string>
+</resources>

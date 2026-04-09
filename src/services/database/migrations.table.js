@@ -1,0 +1,19 @@
+const USERS_TABLE_SQL = `
+CREATE TABLE IF NOT EXISTS users (
+  id INTEGER PRIMARY KEY AUTOINCREMENT,
+  name TEXT NOT NULL,
+  email TEXT NOT NULL UNIQUE,
+  pbi_id INTEGER DEFAULT NULL,
+  is_superadmin INTEGER DEFAULT 0,
+  auth_token TEXT DEFAULT NULL,
+  is_active INTEGER DEFAULT 0,
+  locale TEXT DEFAULT 'en',
+  theme TEXT DEFAULT 'light',
+  created_at TEXT DEFAULT CURRENT_TIMESTAMP,
+  updated_at TEXT DEFAULT CURRENT_TIMESTAMP
+);
+`.trim();
+
+export {
+    USERS_TABLE_SQL,
+}

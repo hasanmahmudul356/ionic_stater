@@ -1,0 +1,343 @@
+/* Global styles for form validation */
+.form-item-wrapper {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 16px;
+    width: 100%;
+}
+
+.form-item-wrapper ion-input {
+    --padding-bottom: 8px;
+    --padding-top: 8px;
+}
+
+.error-text {
+    color: var(--ion-color-danger, #eb445a);
+    font-size: 12px;
+    margin-top: 4px;
+    margin-bottom: 0;
+    padding: 0 0 0 16px;
+    line-height: 1.2;
+    display: block;
+    width: 100%;
+    order: 2; /* Ensure error appears after input */
+}
+
+/* Ensure proper spacing */
+.form-item-wrapper > :first-child {
+    order: 1;
+}
+
+.form-item-wrapper > .error-text {
+    order: 2;
+}
+
+/* Animation for error messages */
+.error-text {
+    animation: fadeInUp 0.2s ease-out;
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(5px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+/* Header Row */
+.header-row {
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+}
+
+.title-wrapper {
+    flex: 1;
+    min-width: 0;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.header-row h4 {
+    margin: 0;
+    font-size: var(--font-size-lg);
+    font-weight: var(--font-weight-bold);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.action-buttons {
+    display: flex;
+    gap: 4px;
+    flex-shrink: 0;
+}
+
+.action-buttons ion-button {
+    --padding-start: 8px;
+    --padding-end: 8px;
+    height: 38px;
+    width: 38px;
+    margin: 0;
+}
+
+.edit-btn {
+    --color: var(--ion-color-primary);
+}
+
+.delete-btn {
+    --color: var(--danger-color);
+}
+
+.filter-modal {
+    --border-radius: 24px 24px 0 0;
+    --backdrop-opacity: 0.5;
+    --box-shadow: 0 -20px 60px rgba(0, 0, 0, 0.3);
+}
+
+.filter-modal::part(content) {
+    border-radius: 24px 24px 0 0;
+    box-shadow: 0 -20px 60px rgba(0, 0, 0, 0.3);
+}
+
+.modal-container {
+    background: var(--card-background);
+    border-radius: 24px 24px 0 0;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.modal-header {
+    padding: 16px 16px 8px 16px;
+    background: var(--ion-modal-background);
+    border-radius: 24px 24px 0 0;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    border-bottom: 1px solid var(--divider-color);
+}
+
+.modal-title-section {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.modal-title-section ion-title {
+    color: var(--ion-text-color);
+    font-size: 20px;
+    font-weight: 700;
+    padding: 0;
+    text-align: left;
+}
+
+.close-button {
+    --color: var(--icon-color);
+    --padding-start: 8px;
+    --padding-end: 8px;
+    --border-radius: 12px;
+    width: 40px;
+    height: 40px;
+    margin: 0;
+    transition: all 0.3s ease;
+}
+
+.input-field {
+    margin-bottom: 1.5rem;
+}
+
+.input-field ion-label {
+    color: #9e9e9e;
+    font-size: 0.95rem;
+    font-weight: 500;
+    margin-bottom: 8px;
+    display: block;
+}
+
+/* This will NOT apply to ion-input inside .form-item-wrapper */
+.filter-modal ion-input:not(.form-item-wrapper ion-input) {
+    --padding-start: 20px;
+    --padding-end: 20px;
+    --padding-top: 0;
+    --padding-bottom: 0;
+    display: flex;
+    align-items: center;
+    border-radius: 16px;
+    border: 2px solid #334155;
+    backdrop-filter: blur(10px);
+    position: relative;
+}
+
+.filter-modal .input-group {
+    margin-bottom: var(--space-lg);
+    padding: 10px;
+}
+
+.form-item-wrapper {
+    display: flex;
+    align-items: center;
+    border-radius: 16px;
+    padding: 0 20px;
+    border: 2px solid #334155;
+    backdrop-filter: blur(10px);
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    min-height: 60px;
+    position: relative;
+}
+
+.form-item-wrapper.ion-invalid {
+    border-color: #f87171;
+    background: rgba(248, 113, 113, 0.05);
+}
+
+.form-item-wrapper.item-has-focus {
+    border-color: #667eea;
+    box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+    background: rgba(30, 41, 59, 0.9);
+}
+
+.form-item-wrapper.item-has-focus .input-icon {
+    opacity: 1;
+    transform: scale(1.1);
+}
+
+.custom-input {
+    --padding-top: 0;
+    --padding-bottom: 0;
+    --padding-start: 0;
+    --placeholder-opacity: 0.8;
+    font-size: 16px;
+    font-weight: 500;
+    flex: 1;
+}
+
+.custom-input:disabled {
+    opacity: 0.7;
+    cursor: not-allowed;
+}
+
+.error-message ion-icon {
+    font-size: 16px;
+}
+
+@keyframes slideDown {
+    from {
+        opacity: 0;
+        transform: translateY(-8px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.form-options {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 10px 0 10px 0;
+}
+
+.form-options ion-item {
+    --background: transparent;
+    --inner-padding-end: 0;
+    --padding-start: 0;
+    --min-height: auto;
+}
+
+.form-options ion-checkbox {
+    --size: 20px;
+    --checkbox-background: rgba(30, 41, 59, 0.8);
+    --checkbox-background-checked: #667eea;
+    --border-color: #475569;
+    --border-color-checked: #667eea;
+    --checkmark-color: white;
+    margin-right: 0.75rem;
+}
+
+.form-options ion-checkbox:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.form-options ion-label {
+    font-size: 0.9rem;
+    font-weight: 500;
+}
+
+.end-message {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    font-size: 14px;
+    text-align: center;
+    border-top: 1px solid var(--divider-color);
+    margin-top: 16px;
+}
+.sticky-search {
+    position: sticky;
+    top: 0; /* Adjust based on your header height */
+    z-index: 99;
+    background: var(--ion-background-color);
+    padding: 12px 0;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.search-refresher {
+    position: absolute;
+    top: -60px;
+    left: 0;
+    right: 0;
+    z-index: 100;
+}
+.calendar-day{
+    color: var(--ion-input-text);
+}
+/* global.css or variables.css */
+
+/* Force dark theme on datetime modal */
+ion-modal {
+    --background: var(--ion-background-color, #000000);
+}
+
+ion-modal::part(content) {
+    --background: var(--ion-background-color, #000000);
+}
+
+/* Style ion-datetime for dark theme */
+ion-datetime {
+    --background: var(--ion-background-color, #000000);
+    --ion-background-color: var(--ion-background-color, #000000);
+    --ion-text-color: var(--ion-text-color, #ffffff);
+    --ion-color-base: var(--ion-text-color, #ffffff);
+
+    /* Calendar header */
+    --header-background: var(--ion-background-color, #000000);
+    --ion-toolbar-background: var(--ion-background-color, #000000);
+
+    /* Calendar days */
+    --calendar-background: var(--ion-background-color, #000000);
+    --wheel-highlight-background: rgba(255, 255, 255, 0.1);
+
+    /* Day styling */
+    --ion-text-color-step-400: #cccccc;
+    --ion-text-color-step-500: #999999;
+    --ion-text-color-step-600: #666666;
+
+    /* Selected day */
+    --highlight-color: var(--ion-color-primary, #3880ff);
+    --highlight-color-opacity: 0.2;
+
+    /* Disabled days */
+    --disabled-opacity: 0.4;
+}
+
